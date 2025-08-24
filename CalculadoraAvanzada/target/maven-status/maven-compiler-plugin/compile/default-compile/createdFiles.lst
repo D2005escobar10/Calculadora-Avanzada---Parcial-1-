@@ -1,0 +1,8 @@
+com\descobar\sitioweb\CalculadoraAvanzada\model\OperationLogEntry.class
+com\descobar\sitioweb\CalculadoraAvanzada\service\TemperatureOperation.class
+com\descobar\sitioweb\CalculadoraAvanzada\model\CalculationResult.class
+com\descobar\sitioweb\CalculadoraAvanzada\service\ArithmeticOperation.class
+com\descobar\sitioweb\CalculadoraAvanzada\service\CalculatorService.class
+com\descobar\sitioweb\CalculadoraAvanzada\service\Operation.class
+com\descobar\sitioweb\CalculadoraAvanzada\service\TrigonometricOperation.class
+com\descobar\sitioweb\CalculadoraAvanzada\controller\CalculatorServlet.class
